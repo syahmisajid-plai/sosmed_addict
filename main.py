@@ -27,7 +27,7 @@ gender = st.selectbox("Jenis Kelamin", ["Male", "Female"])
 academic = {
     "High School (SMA/SMK)": "High School",
     "Undergraduate (S1)": "Undergraduate",
-    "Postgraduate (S2/S3)": "Postgraduate",
+    "Postgraduate (S2/S3)": "Graduate",
 }[
     st.selectbox(
         "Tingkat Pendidikan",
