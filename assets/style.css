@@ -1,0 +1,121 @@
+/* --- GLOBAL DARK THEME --- */
+.stApp {
+  background: linear-gradient(135deg, #7676b9, #2b2d42);
+  color: #f0f0f0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Label teks */
+label,
+.stMetric,
+.stMarkdown,
+.stTextInput label,
+.stSelectbox label,
+.stSlider label,
+.stNumberInput label {
+  color: #ffffff !important;
+}
+
+/* Input dan number input saja */
+/* input, */
+textarea,
+.stNumberInput input {
+  background-color: #2b2d42 !important;
+  color: #ffffff !important;
+  border: 1px solid #444 !important;
+  border-radius: 6px !important;
+}
+
+/* Selectbox biarkan default dark theme */
+div[data-baseweb="select"] {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+/* Placeholder input */
+.stTextInput input::placeholder {
+  color: #b0b0b0 !important;
+}
+
+/* --- Disabled input agar tetap terlihat --- */
+input:disabled,
+textarea:disabled {
+  color: #ffffff !important; /* teks tetap putih */
+  background-color: #ffffff !important; /* sedikit lebih gelap dari normal */
+  opacity: 1 !important; /* hilangkan efek transparan default */
+}
+
+/* Tombol */
+button[kind="primary"],
+.stButton > button {
+  background-color: #4c5fd7 !important;
+  color: white !important;
+  border-radius: 8px;
+}
+button[kind="primary"]:hover,
+.stButton > button:hover {
+  background-color: #6a7ffb !important;
+}
+
+/* Slider track & thumb */
+[data-testid="stSlider"] > div > div > div > div {
+  background: #4c5fd7 !important;
+}
+
+/* === Warna teks st.metric === */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"],
+[data-testid="stMetricDelta"] {
+  color: #ffffff !important;
+}
+
+/* Opsi tambahan agar latar metric konsisten */
+[data-testid="stMetric"] {
+  background-color: rgb(32, 37, 93) !important;
+  border-radius: 10px !important;
+  border: 1px solid #444 !important;
+  padding: 15px !important;
+  /* text-align: center; */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Custom Alert Style --- */
+.custom-alert {
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-top: 15px;
+  font-weight: 500;
+  font-size: 16px;
+  color: #fff;
+  animation: fadeIn 0.6s ease-in-out;
+  text-align: left;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Warna tiap jenis alert */
+.custom-alert.success {
+  background: linear-gradient(90deg, #2ecc71, #27ae60);
+  border-left: 5px solid #1e8449;
+}
+
+.custom-alert.warning {
+  background: linear-gradient(90deg, #f1c40f, #d4ac0d);
+  border-left: 5px solid #b7950b;
+}
+
+.custom-alert.danger {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+  border-left: 5px solid #922b21;
+}
+
+/* Animasi fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
